@@ -55,3 +55,14 @@ img{max-width:100%;height:auto;border-radius:4px}
 footer{background:var(--navy);color:#cfd9e8;padding:1.5rem 1.25rem;font-size:.95rem}
 footer a{color:#fff}
 @media (max-width:700px){.split{grid-template-columns:1fr}.season dl{grid-template-columns:1fr}}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
