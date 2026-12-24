@@ -66,10 +66,10 @@ header .brand {
 }
 
 header .brand-logo {
-  width: 130px !important;
-  height: 55px !important;
-  max-width: 130px !important;
-  max-height: 55px !important;
+  width: 200px !important;
+  height: 100px !important;
+  max-width: 200px !important;
+  max-height: 100px !important;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
