@@ -11,6 +11,41 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* Officer roster */
+
+.officer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.officer-card {
+  text-align: center;
+  overflow: hidden;
+}
+
+.officer-photo {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  background: #e8edf5;
+}
+
+.officer-card h3 {
+  margin-bottom: 8px;
+}
+
+.officer-card p {
+  margin: 6px 0;
+}
+</style>
+
 </head>
 
 <body>
@@ -18,6 +53,7 @@
 <header>
 <div class="bar">
 <a class="brand" href="index.html">Eastwood Robotics</a>
+
 <nav aria-label="Main">
 <ul>
 <li><a href="index.html">Home</a></li>
@@ -34,7 +70,9 @@
 <div class="tape" aria-hidden="true"></div>
 
 <div class="hero small">
-<div><h1>Team Roster</h1></div>
+<div>
+<h1>Team Roster</h1>
+</div>
 </div>
 
 <main>
@@ -48,33 +86,48 @@
 <h2>8787A | Archive</h2>
 <p>Flagship Team | Club Leadership</p>
 
-<div class="grid">
+<div class="grid officer-grid">
 
-<div class="card">
+<div class="card officer-card">
+<img src="images/sebastian.jpg.png"
+alt="Sebastian Michel Velo"
+class="officer-photo">
 <h3>Sebastian Michel Velo</h3>
 <p><strong>Club President</strong></p>
 <p>CAD &amp; Design</p>
 </div>
 
-<div class="card">
+<div class="card officer-card">
+<img src="images/chenxiao.jpg.png"
+alt="Chenxiao Xu"
+class="officer-photo">
 <h3>Chenxiao Xu</h3>
 <p><strong>Club Vice President</strong></p>
 <p>Programming &amp; Driver</p>
 </div>
 
-<div class="card">
+<div class="card officer-card">
+<img src="images/marco.jpg.png"
+alt="Marco Sanchez"
+class="officer-photo">
 <h3>Marco Sanchez</h3>
 <p><strong>Public Relations</strong></p>
 <p>Building &amp; Engineering Documentation</p>
 </div>
 
-<div class="card">
+<div class="card officer-card">
+<img src="images/christopher.jpg.png"
+alt="Christopher Munoz"
+class="officer-photo">
 <h3>Christopher Munoz</h3>
 <p><strong>Club Treasurer</strong></p>
 <p>Engineering Documentation</p>
 </div>
 
-<div class="card">
+<div class="card officer-card">
+<img src="images/ashley.jpg.png"
+alt="Ashley Gameros"
+class="officer-photo">
 <h3>Ashley Gameros</h3>
 <p><strong>Club Secretary</strong></p>
 <p>Engineering Documentation</p>
