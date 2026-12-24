@@ -57,16 +57,18 @@ footer a{color:#fff}
 @media (max-width:700px){.split{grid-template-columns:1fr}.season dl{grid-template-columns:1fr}}
 /* Navigation logo */
 
+/* Navigation logo */
+
 header .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 15px;
 }
 
 header .brand-logo {
-  width: 55px !important;
+  width: 130px !important;
   height: 55px !important;
-  max-width: 55px !important;
+  max-width: 130px !important;
   max-height: 55px !important;
   object-fit: contain;
   display: block;
