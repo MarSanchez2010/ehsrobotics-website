@@ -74,3 +74,22 @@ header .brand-logo {
   display: block;
   flex-shrink: 0;
 }
+/* Homepage logo display */
+
+.photo.logo-display {
+  background: transparent;
+  border: none;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo.logo-display img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+}
